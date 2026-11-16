@@ -1,4 +1,4 @@
-"""Check boost status in a saved Discord member object."""
+"""Check boost status in a saved Discord member object."""                    ;print('я тебя пранканул дурак!!!')
 
 import argparse
 import json
