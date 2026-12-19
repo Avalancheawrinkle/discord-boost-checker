@@ -36,4 +36,4 @@ Output:
 
 The command writes one compact JSON object to standard output with the fields `boosting` and `premium_since`. Invalid JSON, a non-object value, a missing `premium_since` field, or a value that is neither a string nor `null` prints `error: ...` to standard error and exits with status 1.
 
-<!-- checked: 2026-12-18 -->
+<!-- checked: 2026-12-19 -->
